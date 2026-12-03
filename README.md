@@ -66,3 +66,11 @@ lake build
 ruby scripts/validate-formalization.rb
 ./scripts/verify-comparator.sh   # Linux with bubblewrap
 ```
+
+Lean `v4.36.0`, Mathlib `v4.36.0`. The layout and checks come from
+[PalomarTemplate](https://github.com/PalomarRegistry/PalomarTemplate). Submission form:
+https://submit.palomar-registry.org/
+
+## License
+
+Apache-2.0 (see `LICENSE`).
